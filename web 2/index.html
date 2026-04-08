@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enfoque Digital | Agencia Creativa</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <header>
+        <nav class="contenedor">
+            <div class="logo">Enfoque<span>Digital</span></div>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="contenido-hero">
+            <h1>Creamos soluciones que impulsan tu marca</h1>
+            <p>Diseño web, marketing y estrategia digital a medida.</p>
+            <a href="#contacto" class="btn">Hablemos</a>
+        </div>
+    </section>
+
+    <section id="servicios" class="seccion contenedor">
+        <h2 class="titulo-seccion">Nuestros Servicios</h2>
+        <div class="grilla-servicios">
+            <div class="servicio">
+                <h3>Diseño Web</h3>
+                <p>Sitios modernos y adaptables a cualquier dispositivo.</p>
+            </div>
+            <div class="servicio">
+                <h3>SEO</h3>
+                <p>Posicionamos tu negocio en los primeros resultados de búsqueda.</p>
+            </div>
+            <div class="servicio">
+                <h3>Social Media</h3>
+                <p>Gestión estratégica de comunidades online.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion-contacto">
+        <div class="contenedor">
+            <h2>Cuéntanos tu proyecto</h2>
+            <form id="formularioContacto" action="php.php" method="POST">
+                <input type="text" name="nombre" placeholder="Nombre completo" required>
+                <input type="email" name="email" placeholder="Correo electrónico" required>
+                <textarea name="mensaje" placeholder="¿En qué podemos ayudarte?"></textarea>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+            <div id="respuesta" class="mensaje-alerta"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Enfoque Digital - Agencia de Desarrollo</p>
+    </footer>
+
+    <script src="php.php"></script>
+</body>
+</html>
